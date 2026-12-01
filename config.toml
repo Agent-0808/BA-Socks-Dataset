@@ -1,0 +1,17 @@
+[paths]
+input = "data/article.md"
+output = "data/sock_types.csv"
+
+[parse]
+# 整节跳过（按二级标题原文匹配）
+exclude_sections = ["目录", "小遁(站娘)"]
+
+[export]
+format = "csv"          # csv | tsv
+encoding = "utf-8-sig"  # 兼容 Excel
+color_separator = "|"
+bool_true = "true"
+bool_false = "false"
+
+[images]
+base_url = "https://static.kivo.wiki/"
