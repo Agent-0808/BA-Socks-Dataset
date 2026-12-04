@@ -13,4 +13,11 @@ venv/
 # Local docs / scratch scripts
 .trae/
 
-data/
+# Data files stay local; only keep the directory markers
+data/*
+!data/input/
+!data/output/
+data/input/*
+!data/input/.gitkeep
+data/output/*
+!data/output/.gitkeep

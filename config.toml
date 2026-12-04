@@ -1,6 +1,6 @@
 [paths]
-input = "data/article.md"
-output = "data/sock_types.csv"
+input = "data/input/article.md"
+output = "data/output/sock_types.csv"
 
 [parse]
 # 整节跳过（按二级标题原文匹配）
@@ -15,3 +15,12 @@ bool_false = "false"
 
 [images]
 base_url = "https://static.kivo.wiki/"
+
+[enhance]
+# 袜子统计表与 BA-CII 增强数据
+socks_xlsx = "data/input/🧦蔚蓝档案学生袜子统计表🧦_数据表.xlsx"
+sheet = "数据表"
+ba_cii_dir = "data/input/BA-Characters-Internal-ID"
+socks_mapping_output = "data/output/socks_mapping.csv"
+students_data_output = "data/output/students_data_socks.csv"
+students_output = "data/output/student_socks.json"
